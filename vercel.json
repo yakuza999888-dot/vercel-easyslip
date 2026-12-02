@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/verify-slip.js": {
+      "maxDuration": 30
+    }
+  }
+}
